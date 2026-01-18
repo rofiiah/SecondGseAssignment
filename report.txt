@@ -1,0 +1,8 @@
+DATASET ANALYSIS REPORT
+-----------------------
+Total: 882.0
+Average: 63.0
+Minimum: 20.0
+Maximum: 96.0
+Performance: High Performance
+Unique Categories Count: 8
