@@ -115,7 +115,7 @@ The same information is saved in `report.txt`.
 ---
 
 ## Author
-LaiTechTinker
+Rofiah mahmud
 
 ## Academic Use
 This project is intended for educational and learning purposes.
